@@ -1,1 +1,2 @@
-### 0-1 MinPerimeterRectangle 
+### 10-1 MinPerimeterRectangle 
+### 10-2 CountFactors - i*i < N 대신 i < Math.sqrt(N) 써야 100%뜸 자바기준... 

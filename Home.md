@@ -1,1 +1,1 @@
-Welcome to the codility wiki!
+코딜리티 레슨 문제 풀이~~
